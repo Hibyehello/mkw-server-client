@@ -1,5 +1,9 @@
 #include "KartObjectProxy.hh"
 
+extern "C" {
+#include <revolution.h>
+}
+
 #include "game/kart/KartCollide.hh"
 #include "game/kart/KartDynamics.hh"
 #include "game/kart/KartMove.hh"
@@ -28,6 +32,13 @@ u16 KartObjectProxy::getTimeInRespawn() const {
 
 s16 KartObjectProxy::getTimeBeforeBoostEnd(u8 type) const {
     return m_accessor->move->m_boost.m_timesBeforeEnd[type];
+}
+
+const Vec3 *KartObjectProxy::getPos() const {
+    //const Vec3* pos = REPLACED(getPos)();
+    //SP_LOG("GetPos: { %f, %f, %f }", pos->x, pos->y, pos->z);
+
+    return REPLACED(getPos)();
 }
 
 } // namespace Kart

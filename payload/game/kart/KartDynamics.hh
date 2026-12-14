@@ -17,6 +17,9 @@ public:
     const Vec3 *movingRoadVel() const;
     const Vec3 *movingWaterVel() const;
 
+    void REPLACED(calc)();
+    REPLACE void calc();
+
 private:
     u8 _000[0x068 - 0x000];
     Vec3 m_pos;

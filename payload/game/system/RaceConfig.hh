@@ -8,7 +8,7 @@
 #include <array>
 
 // Place-holder.
-inline constexpr u8 g_playerIdToReplay = 0;
+inline constexpr u8 g_playerIdToReplay = 1;
 inline constexpr u8 g_localPlayerIdToReplay = 0;
 
 namespace System {

@@ -12,6 +12,9 @@ public:
     REPLACE void createComponents(KartSettings *settings);
     void calcEarly();
 
+    void REPLACED(calcPass1)();
+    REPLACE void calcPass1();
+
 private:
     u8 _00[0x1c - 0x00];
     KartState *m_state;

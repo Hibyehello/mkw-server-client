@@ -48,7 +48,8 @@ class KartObjectProxy {
 public:
     KartObjectProxy();
 
-    const Vec3 *getPos() const;
+    const Vec3 *REPLACED(getPos)() const;
+    REPLACE const Vec3 *getPos() const;
     const Vec3 *getLastPos() const;
     const Quat *getMainRot() const;
     KartState *getKartState();
